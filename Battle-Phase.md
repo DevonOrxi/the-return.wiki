@@ -1,5 +1,3 @@
-# Battle Phase
-
 A battle phase is a distinct segment of gameplay with its own rules.
 
 ## Your good ol' Battle Phase
